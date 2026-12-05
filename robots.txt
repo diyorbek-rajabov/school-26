@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sayt manzili (boshqa domenga ko'chirilsa, almashtiring):
+Sitemap: https://diyorbekkkrajabovv700-lang.github.io/school-26/sitemap.xml

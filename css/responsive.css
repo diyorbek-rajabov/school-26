@@ -1,0 +1,443 @@
+/* ==========================================================================
+   26-maktab — Moslashuvchan dizayn (responsive)
+   Asosiy stillar mobil uchun yozilgan; bu yerda kattaroq ekranlar uchun
+   kengaytmalar (min-width), harakatni kamaytirish va chop etish stillari.
+   Sinov kengliklari: 360, 390, 768, 1024, 1440, 1920px.
+   ========================================================================== */
+
+/* Juda kichik telefonlar (≤ 380px) */
+@media (max-width: 380px) {
+  .brand__sub {
+    display: none;
+  }
+
+  .hero__actions .btn {
+    flex: 1 1 100%;
+  }
+
+  .stat {
+    padding-inline: var(--space-2);
+  }
+}
+
+/* < 600px — telefonlar: ixcham o'qituvchi kartalari va galereya yozuvlari */
+@media (max-width: 599px) {
+  .teacher-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-3);
+  }
+
+  .teacher-grid .avatar {
+    width: 72px;
+    height: 72px;
+    font-size: 1.5rem;
+    border-width: 3px;
+  }
+
+  .person-card__portrait {
+    aspect-ratio: 1 / 0.9;
+    padding-bottom: var(--space-5);
+  }
+
+  .person-card__subject {
+    bottom: var(--space-3);
+    max-width: 92%;
+    white-space: normal;
+    text-align: center;
+    font-size: 0.6875rem;
+  }
+
+  .person-card__body {
+    padding: var(--space-4) var(--space-2);
+  }
+
+  .person-card h3 {
+    font-size: var(--fs-base);
+  }
+
+  .person-card p,
+  .person-card__meta {
+    font-size: 0.75rem;
+  }
+
+  .gallery-item__caption {
+    left: var(--space-3);
+    right: var(--space-3);
+    font-size: 0.8125rem;
+    line-height: 1.3;
+  }
+
+  .gallery-item__caption small,
+  .gallery-item__zoom {
+    display: none;
+  }
+}
+
+/* ≥ 600px — katta telefonlar / kichik planshetlar */
+@media (min-width: 600px) {
+  .features,
+  .news-grid,
+  .teacher-grid,
+  .leader-grid,
+  .mv-grid,
+  .values,
+  .grid--2,
+  .grid--3,
+  .grid--4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .pillars {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .pillar {
+    flex-direction: column;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 180px;
+  }
+
+  .gallery-grid--full {
+    grid-auto-rows: 200px;
+  }
+
+  .form-grid--2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .form-grid--2 .field--full {
+    grid-column: 1 / -1;
+  }
+
+  .back-to-top {
+    right: var(--space-5);
+    bottom: var(--space-5);
+  }
+}
+
+/* ≥ 768px — planshetlar */
+@media (min-width: 768px) {
+  .stats__grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .stat {
+    padding: var(--space-6) var(--space-4);
+  }
+
+  .stat:nth-child(odd) {
+    border-right: 0;
+  }
+
+  .stat:nth-child(-n + 2) {
+    border-bottom: 0;
+  }
+
+  .stat + .stat {
+    border-left: 1px solid var(--line);
+  }
+
+  .leader-main {
+    grid-template-columns: 0.8fr 1.2fr;
+  }
+
+  .leader-main__portrait {
+    min-height: 100%;
+  }
+
+  .cta__inner {
+    grid-template-columns: 1.4fr auto;
+  }
+
+  .footer__grid {
+    grid-template-columns: 1.4fr 1fr 1fr;
+  }
+
+  .footer__about {
+    grid-column: 1 / -1;
+  }
+
+  .timeline {
+    padding-left: var(--space-7);
+  }
+
+  .timeline__item::before {
+    left: calc(var(--space-7) * -1 + 1px);
+  }
+}
+
+/* ≥ 1024px — noutbuklar */
+@media (min-width: 1024px) {
+  :root {
+    --header-h: 84px;
+  }
+
+  .topbar {
+    display: block;
+  }
+
+  .split {
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(3rem, 1rem + 5vw, 6rem);
+  }
+
+  .split--reverse > :first-child {
+    order: 2;
+  }
+
+  .features,
+  .teacher-grid,
+  .grid--4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .news-grid,
+  .leader-grid,
+  .values,
+  .grid--3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 200px;
+    gap: var(--space-4);
+  }
+
+  .gallery-grid--full {
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 240px;
+  }
+
+  .contact-layout {
+    grid-template-columns: 0.85fr 1.15fr;
+  }
+
+  .footer__grid {
+    grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+  }
+
+  .footer__about {
+    grid-column: auto;
+  }
+
+  .lightbox__nav--prev {
+    left: var(--space-5);
+  }
+
+  .lightbox__nav--next {
+    right: var(--space-5);
+  }
+
+  .lightbox__stage {
+    padding: 0 6rem;
+  }
+}
+
+/* ≥ 1280px — to'liq gorizontal menyu (9 band sig'ishi uchun) */
+@media (min-width: 1280px) {
+  .nav-toggle,
+  .nav__head,
+  .nav__contact,
+  .nav-backdrop {
+    display: none;
+  }
+
+  .nav {
+    position: static;
+    flex-direction: row;
+    align-items: center;
+    gap: var(--space-5);
+    width: auto;
+    padding: 0;
+    overflow: visible;
+    color: inherit;
+    background: none;
+    transform: none;
+    visibility: visible;
+    transition: none;
+  }
+
+  .nav__list {
+    display: flex;
+    align-items: center;
+    gap: clamp(0.65rem, 0.1rem + 0.9vw, 1.5rem);
+  }
+
+  .nav__link {
+    padding: var(--space-2) 0;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--navy-900);
+    border-bottom: 0;
+    white-space: nowrap;
+  }
+
+  /* Faol sahifa indikatori — oltin chiziq */
+  .nav__link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -2px;
+    height: 2px;
+    background: var(--gold-500);
+    border-radius: 2px;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform var(--dur) var(--ease);
+  }
+
+  .nav__link:hover::after,
+  .nav__link[aria-current="page"]::after {
+    transform: scaleX(1);
+  }
+
+  .nav__link[aria-current="page"]::before {
+    display: none;
+  }
+
+  .nav__link:hover,
+  .nav__link[aria-current="page"] {
+    color: var(--navy-900);
+  }
+
+  .has-hero .site-header:not(.is-scrolled) .nav__link {
+    color: rgba(255, 255, 255, 0.88);
+  }
+
+  .has-hero .site-header:not(.is-scrolled) .nav__link:hover,
+  .has-hero .site-header:not(.is-scrolled) .nav__link[aria-current="page"] {
+    color: var(--white);
+  }
+
+  /* "Bog'lanish" bandi desktop'da oltin tugma ko'rinishida */
+  .nav__link--cta {
+    margin-left: var(--space-2);
+    padding: 0.6rem 1.2rem;
+    color: var(--navy-950) !important;
+    background: var(--gold-500);
+    border-radius: 999px;
+    transition: background-color var(--dur) var(--ease);
+  }
+
+  .nav__link--cta::after {
+    display: none;
+  }
+
+  .nav__link--cta:hover,
+  .nav__link--cta[aria-current="page"] {
+    background: var(--gold-400);
+    box-shadow: inset 0 0 0 2px var(--navy-900);
+  }
+}
+
+/* 1280–1439px: menyu sig'ishi uchun logo ostidagi matnni yashirish */
+@media (min-width: 1280px) and (max-width: 1439px) {
+  .brand__sub {
+    display: none;
+  }
+}
+
+/* ≥ 1280px — katta ekranlar */
+@media (min-width: 1280px) {
+  .gallery-grid--full {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .timeline {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ≥ 1600px — juda keng monitorlar (1920px) */
+@media (min-width: 1600px) {
+  :root {
+    --container: 1360px;
+  }
+
+  .gallery-grid {
+    grid-auto-rows: 230px;
+  }
+}
+
+/* Faqat sichqoncha bilan ishlaydigan qurilmalarda hover effektlari.
+   Sensorli ekranlarda kartalar "yopishib" qolmasligi uchun. */
+@media (hover: none) {
+  .feature:hover,
+  .news-card:hover,
+  .person-card:hover,
+  .leader-card:hover,
+  .info-card:hover,
+  .facility:hover {
+    transform: none;
+  }
+
+  .gallery-item__zoom {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Harakatni kamaytirish sozlamasi (accessibility) */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
+  }
+
+  .js [data-reveal] {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Chop etish */
+@media print {
+  .topbar,
+  .site-header,
+  .nav,
+  .back-to-top,
+  .cta,
+  .site-footer .social,
+  .toolbar {
+    display: none !important;
+  }
+
+  .hero,
+  .page-hero {
+    min-height: 0;
+    margin: 0;
+    padding: 1rem 0;
+    color: #000;
+    background: none;
+  }
+
+  .hero h1,
+  .page-hero h1 {
+    color: #000;
+  }
+
+  .hero::before,
+  .page-hero::before,
+  .hero__media,
+  .page-hero__media {
+    display: none;
+  }
+
+  .js [data-reveal] {
+    opacity: 1;
+    transform: none;
+  }
+}
