@@ -5,16 +5,20 @@
   'use strict';
 
   const cardTemplate = (t, i) => {
-    const { escapeHTML, icon } = window.School26.utils;
+    const { escapeHTML, icon, basePath } = window.School26.utils;
     const initials = (t.initials || t.name || '?').slice(0, 2).toUpperCase();
+    const portrait = t.photo
+      ? `<img class="avatar avatar--photo" src="${basePath()}assets/images/teachers/${encodeURIComponent(t.photo)}.webp" width="200" height="200" alt="${escapeHTML(t.name)}" loading="lazy" decoding="async">`
+      : `<span class="avatar" aria-hidden="true">${escapeHTML(initials)}</span>`;
+    const position = t.since ? `${t.position} · ${t.since}-yildan` : t.position;
     return `<article class="person-card" data-reveal style="--reveal-delay:${(i % 4) * 0.07}s">
       <div class="person-card__portrait">
-        <span class="avatar" aria-hidden="true">${escapeHTML(initials)}</span>
+        ${portrait}
         <span class="badge badge--gold person-card__subject">${escapeHTML(t.subject)}</span>
       </div>
       <div class="person-card__body">
         <h3>${escapeHTML(t.name)}</h3>
-        <p>${escapeHTML(t.position)}</p>
+        <p>${escapeHTML(position)}</p>
         <div class="person-card__meta">${icon('layers')}<span>${escapeHTML(t.department)}</span></div>
       </div>
     </article>`;
@@ -50,7 +54,7 @@
         list.dataset.ready = '';
       };
 
-      createChips(filtersEl, unique(teachers, 'department'), (department) => {
+      createChips(filtersEl, unique(teachers, 'department').sort((a, b) => a.localeCompare(b, 'uz')), (department) => {
         state.department = department;
         render();
       });
