@@ -235,22 +235,22 @@
 
   /** Galereya — `wide`/`tall` katta to'rda kattaroq katak egallaydi. */
   const gallery = Object.freeze([
-    { image: 'school-building', title: 'Maktab binosi', category: 'Maktab binosi', layout: 'wide' },
-    { image: 'classroom-lesson', title: 'Faol dars jarayoni', category: 'Sinfxonalar' },
-    { image: 'graduation', title: 'Bitiruv kechasi', category: 'Tadbirlar', layout: 'tall' },
-    { image: 'classroom-students', title: 'Sinfda guruh bilan ishlash', category: 'Sinfxonalar' },
-    { image: 'student-success', title: 'Yutuqlarimiz bilan faxrlanamiz', category: 'Yutuqlar' },
-    { image: 'library', title: 'Maktab kutubxonasi', category: 'Maktab binosi' },
-    { image: 'science-lab', title: 'Kimyo laboratoriyasi', category: 'Sinfxonalar' },
-    { image: 'teamwork', title: 'Loyiha ustida jamoaviy ish', category: 'Faoliyat', layout: 'wide' },
-    { image: 'young-learners', title: 'Boshlang‘ich sinf o‘quvchilari', category: 'Faoliyat' },
-    { image: 'assembly-hall', title: 'Majlislar zali', category: 'Tadbirlar' },
-    { image: 'computer-class', title: 'Informatika darsi', category: 'Sinfxonalar' },
-    { image: 'student-focus', title: 'Mustaqil ta’lim', category: 'Faoliyat' },
-    { image: 'seminar', title: 'Ustozlar seminari', category: 'Tadbirlar' },
-    { image: 'teacher-board', title: 'Darsda yangi mavzu', category: 'Sinfxonalar' },
-    { image: 'classroom-group', title: 'Ochiq dars', category: 'Faoliyat' },
-    { image: 'library-aisle', title: 'Kitob javonlari orasida', category: 'Maktab binosi' },
+    { image: 'school-gate', title: 'Maktab darvozasi', category: 'Maktab hududi', layout: 'wide' },
+    { image: 'classroom-lesson', title: 'Informatika darsi', category: 'Darslar' },
+    { image: 'school-garden', title: 'Yashil xiyobon', category: 'Maktab hududi', layout: 'tall' },
+    { image: 'library', title: 'Maktab kutubxonasi', category: 'Kutubxona' },
+    { image: 'science-lab', title: 'Fizika xonasida dars', category: 'Darslar' },
+    { image: 'school-building', title: 'Maktab binosi', category: 'Maktab hududi' },
+    { image: 'classroom-empty', title: 'Yo‘l harakati qoidalari xonasi', category: 'Xonalar' },
+    { image: 'computer-class', title: 'Informatika xonasi', category: 'Xonalar', layout: 'wide' },
+    { image: 'library-shelves', title: 'Kitob javonlari orasida', category: 'Kutubxona' },
+    { image: 'assembly-hall', title: 'Majlislar xonasi', category: 'Xonalar' },
+    { image: 'classroom-students', title: 'Kompyuterda amaliy mashg‘ulot', category: 'Darslar' },
+    { image: 'school-alley', title: 'Maktabga olib boruvchi xiyobon', category: 'Maktab hududi' },
+    { image: 'classroom-bright', title: 'Yangi partalar bilan jihozlangan sinf', category: 'Xonalar' },
+    { image: 'teacher-board', title: 'Ustoz va shogirdlar', category: 'Darslar' },
+    { image: 'library-reading', title: 'Kutubxonaning o‘qish zali', category: 'Kutubxona' },
+    { image: 'school-yard', title: 'Maktab hovlisi', category: 'Maktab hududi' },
   ]);
 
   window.School26 = Object.assign(window.School26 || {}, {
