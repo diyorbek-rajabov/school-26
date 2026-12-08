@@ -64,7 +64,7 @@ handler'iga backend yoki forma xizmati (masalan, Telegram bot API orqali o'z ser
 
 ## Saytni joylash (deploy)
 
-1. Sayt GitHub Pages’da: https://diyorbekkkrajabovv700-lang.github.io/school-26/ — `sitemap.xml` va `robots.txt` shu manzilga sozlangan. Boshqa domenga ko‘chirilsa, ularni yangilang.
+1. Sayt GitHub Pages’da: https://diyorbek-rajabov.github.io/school-26/ — `sitemap.xml` va `robots.txt` shu manzilga sozlangan. Boshqa domenga ko‘chirilsa, ularni yangilang.
 2. Open Graph rasm (`og:image`) nisbiy yo'lda — ijtimoiy tarmoqlar to'g'ri ko'rsatishi uchun
    uni to'liq URL'ga (`https://domen.uz/assets/images/og-image.jpg`) o'zgartirish tavsiya etiladi.
 3. Hostingda gzip/brotli siqish va statik fayllar keshini yoqing (ko'pchilik hostinglarda standart).
