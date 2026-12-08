@@ -50,6 +50,23 @@
 
 /* < 600px — telefonlar: ixcham o'qituvchi kartalari va galereya yozuvlari */
 @media (max-width: 599px) {
+  /* "Ilm — kelajak kaliti" yozuvi rasmni yopmasligi uchun ixcham va pastda */
+  .media-stack__tag {
+    top: auto;
+    bottom: var(--space-2);
+    left: 0;
+    gap: var(--space-2);
+    padding: var(--space-2) var(--space-3);
+    font-size: 0.8125rem;
+  }
+
+  .media-stack__tag .icon {
+    width: 28px;
+    height: 28px;
+    padding: 6px;
+    border-radius: 8px;
+  }
+
   .teacher-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: var(--space-3);
