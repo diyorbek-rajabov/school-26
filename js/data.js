@@ -72,7 +72,6 @@
       body: [
         'Yig‘ilishda birinchi chorak natijalari, davomat, o‘quvchilarning xavfsizligi va to‘garaklar faoliyati muhokama qilinadi.',
         'Yig‘ilish sanasi, vaqti va joyi maktab ma’muriyati tomonidan alohida e’lon qilinadi.',
-        'Ushbu matn namuna sifatida berilgan — aniq sana va vaqtni kiriting.',
       ],
     },
     {
@@ -86,7 +85,6 @@
       body: [
         'Haftalik davomida o‘quvchilar sevimli asarlari haqida taqdimotlar tayyorlashdi, shoir va yozuvchilar ijodiga bag‘ishlangan adabiy kechalar o‘tkazildi.',
         'Tanlov g‘oliblari haftalik yakunida taqdirlanadi.',
-        'Ushbu matn namuna sifatida berilgan — uni haqiqiy yangilik matni bilan almashtiring.',
       ],
     },
   ]);
