@@ -329,36 +329,6 @@ ol {
   transform: translateY(0);
 }
 
-/* Tahrirlanadigan namuna ma'lumot belgisi */
-.placeholder-note {
-  display: flex;
-  align-items: flex-start;
-  gap: var(--space-3);
-  margin-top: var(--space-6);
-  padding: var(--space-3) var(--space-4);
-  font-size: var(--fs-xs);
-  line-height: 1.5;
-  color: var(--muted);
-  background: var(--gold-50);
-  border: 1px dashed var(--gold-400);
-  border-radius: var(--radius-sm);
-}
-
-.placeholder-note .icon {
-  color: var(--gold-700);
-  margin-top: 1px;
-}
-
-.section--navy .placeholder-note {
-  background: rgba(255, 255, 255, 0.05);
-  color: rgba(255, 255, 255, 0.75);
-  border-color: rgba(216, 183, 102, 0.5);
-}
-
-.section--navy .placeholder-note .icon {
-  color: var(--gold-400);
-}
-
 .badge {
   display: inline-flex;
   align-items: center;
@@ -993,10 +963,6 @@ ol {
   margin-top: var(--space-1);
   font-size: var(--fs-sm);
   color: var(--muted);
-}
-
-.stats .placeholder-note {
-  margin-top: var(--space-4);
 }
 
 /* Maktab haqida (split) */

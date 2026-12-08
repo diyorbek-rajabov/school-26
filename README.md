@@ -51,9 +51,6 @@ balki aniq "namuna / kiritiladi" deb belgilangan:
 
 Telefon/email kiritilsa, ular butun saytda avtomatik bosiladigan havolaga (`tel:` / `mailto:`) aylanadi.
 
-Saytdagi sariq "namuna" eslatmalari `placeholder-note` klassiga ega. Ma'lumotlar to'ldirilgach,
-ularni HTML'dan o'chiring (yoki vaqtincha `css/style.css` ga `.placeholder-note { display: none; }` qo'shing).
-
 ## Rasm qo'shish
 
 Har bir rasm uchun 3 o'lcham kerak (16:10 nisbat, WebP): `nom-400.webp` (400×250),
