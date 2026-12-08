@@ -218,6 +218,7 @@
 }
 
 .leader-main__portrait {
+  position: relative;
   display: grid;
   place-items: center;
   min-height: 280px;
@@ -232,7 +233,7 @@
   font-size: 3rem;
 }
 
-.leader-main__portrait:has(.leader-main__photo) {
+.leader-main__portrait--photo {
   display: block;
   position: relative;
   min-height: 0;
