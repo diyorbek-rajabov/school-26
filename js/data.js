@@ -39,7 +39,10 @@
     { icon: 'award', value: 30, suffix: '+', label: 'Ta’lim yillari' },
   ]);
 
-  /** Yangiliklar — NAMUNA kontent. Sana formati: YYYY-MM-DD. */
+  /**
+   * Yangiliklar. Sana formati: YYYY-MM-DD (saytda eng yangisi birinchi chiqadi).
+   * Ixtiyoriy `link: { url: 'https://...', label: '...' }` — modal oynada tugma.
+   */
   const news = Object.freeze([
     {
       id: 'canva-bepul-kurslar',
@@ -57,90 +60,6 @@
       ],
       // Ixtiyoriy: modal oynada tugma sifatida chiqadi (faqat https:// havolalar)
       link: { url: 'https://aileaders.uz', label: 'aileaders.uz saytiga o‘tish' },
-    },
-    {
-      id: 'yangi-oquv-yili',
-      date: '2026-09-02',
-      category: 'Tadbirlar',
-      image: 'school-building',
-      title: 'Yangi o‘quv yili tantanali ravishda boshlandi',
-      excerpt:
-        'Maktabimizda “Bilimlar kuni” munosabati bilan tantanali yig‘ilish bo‘lib o‘tdi. Birinchi sinf o‘quvchilari ilk bor maktab ostonasiga qadam qo‘yishdi.',
-      body: [
-        'Yangi o‘quv yilining birinchi kuni maktabimiz hovlisida tantanali yig‘ilish bilan boshlandi. Tadbirda o‘quvchilar, ota-onalar va pedagoglar jamoasi ishtirok etdi.',
-        'Birinchi sinf o‘quvchilariga “Birinchi qo‘ng‘iroq” chalindi, bitiruvchi sinf o‘quvchilari esa kichiklarga ezgu tilaklarini bildirishdi.',
-        'Ushbu matn namuna sifatida berilgan — uni haqiqiy yangilik matni bilan almashtiring.',
-      ],
-    },
-    {
-      id: 'fan-olimpiadasi',
-      date: '2026-10-14',
-      category: 'Yutuqlar',
-      image: 'student-success',
-      title: 'O‘quvchilarimiz fan olimpiadasida faol ishtirok etdi',
-      excerpt:
-        'Fan olimpiadalarining maktab bosqichi yakunlandi. G‘oliblar keyingi bosqichda maktab sharafini himoya qiladi.',
-      body: [
-        'Matematika, fizika, kimyo, biologiya va ingliz tili fanlari bo‘yicha olimpiadaning maktab bosqichi o‘tkazildi.',
-        'Eng yuqori natija ko‘rsatgan o‘quvchilar tuman bosqichiga yo‘llanma oldi. Ularga ustozlari tomonidan qo‘shimcha tayyorgarlik mashg‘ulotlari tashkil etiladi.',
-        'Ushbu matn namuna sifatida berilgan — natijalar va ishtirokchilar haqidagi haqiqiy ma’lumotni kiriting.',
-      ],
-    },
-    {
-      id: 'kitobxonlik-haftaligi',
-      date: '2026-11-05',
-      category: 'Ma’naviyat',
-      image: 'library',
-      title: 'Maktab kutubxonasida kitobxonlik haftaligi',
-      excerpt:
-        'Kitobxonlik haftaligi doirasida adabiy kechalar, kitob taqdimotlari va “Eng faol kitobxon” tanlovi o‘tkazilmoqda.',
-      body: [
-        'Haftalik davomida o‘quvchilar sevimli asarlari haqida taqdimotlar tayyorlashdi, shoir va yozuvchilar ijodiga bag‘ishlangan adabiy kechalar o‘tkazildi.',
-        'Tanlov g‘oliblari haftalik yakunida taqdirlanadi.',
-        'Ushbu matn namuna sifatida berilgan — uni haqiqiy yangilik matni bilan almashtiring.',
-      ],
-    },
-    {
-      id: 'ota-onalar-yigilishi',
-      date: '2026-11-20',
-      category: 'E’lonlar',
-      image: 'assembly-hall',
-      title: 'Umummaktab ota-onalar yig‘ilishi haqida e’lon',
-      excerpt:
-        'Hurmatli ota-onalar! Birinchi chorak yakunlari va o‘quv jarayoni masalalari bo‘yicha umumiy yig‘ilishga taklif etamiz.',
-      body: [
-        'Yig‘ilishda birinchi chorak natijalari, davomat, o‘quvchilarning xavfsizligi va to‘garaklar faoliyati muhokama qilinadi.',
-        'Yig‘ilish sanasi, vaqti va joyi maktab ma’muriyati tomonidan alohida e’lon qilinadi.',
-        'Ushbu matn namuna sifatida berilgan — aniq sana va vaqtni kiriting.',
-      ],
-    },
-    {
-      id: 'stem-laboratoriya',
-      date: '2026-10-01',
-      category: 'Ta’lim',
-      image: 'science-lab',
-      title: 'Tabiiy fanlar bo‘yicha amaliy mashg‘ulotlar kuchaytirildi',
-      excerpt:
-        'Kimyo va biologiya darslarida laboratoriya tajribalari soni oshirilib, o‘quvchilarning amaliy ko‘nikmalari rivojlantirilmoqda.',
-      body: [
-        'Tabiiy fanlar o‘qituvchilari tomonidan har bir mavzu bo‘yicha amaliy tajribalar rejasi ishlab chiqildi.',
-        'O‘quvchilar kichik guruhlarda ishlab, tajriba natijalarini tahlil qilish va taqdim etishni o‘rganmoqda.',
-        'Ushbu matn namuna sifatida berilgan — uni haqiqiy yangilik matni bilan almashtiring.',
-      ],
-    },
-    {
-      id: 'sport-musobaqasi',
-      date: '2026-09-25',
-      category: 'Sport',
-      image: 'teamwork',
-      title: 'Maktablararo sport musobaqalariga tayyorgarlik',
-      excerpt:
-        'Maktab terma jamoalari mini-futbol, voleybol va shaxmat bo‘yicha musobaqalarga tayyorgarlik ko‘rmoqda.',
-      body: [
-        'Jismoniy tarbiya o‘qituvchilari rahbarligida terma jamoalar uchun muntazam mashg‘ulotlar tashkil etildi.',
-        'Musobaqa jadvali e’lon qilingach, natijalar haqida alohida xabar beriladi.',
-        'Ushbu matn namuna sifatida berilgan — uni haqiqiy yangilik matni bilan almashtiring.',
-      ],
     },
   ]);
 

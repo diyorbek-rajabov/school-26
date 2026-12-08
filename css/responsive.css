@@ -446,3 +446,32 @@
     transform: none;
   }
 }
+
+/* Yagona yangilik bo'lsa — to'liq kenglikdagi gorizontal "asosiy yangilik" kartasi.
+   Yangiliklar ko'paysa, oddiy to'rga avtomatik qaytadi. */
+@media (min-width: 768px) {
+  .news-grid > .news-card:only-child {
+    grid-column: 1 / -1;
+    flex-direction: row;
+  }
+
+  .news-grid > .news-card:only-child .news-card__media {
+    flex: 0 0 55%;
+    aspect-ratio: 16 / 10;
+  }
+
+  .news-grid > .news-card:only-child .news-card__body {
+    justify-content: center;
+    padding: clamp(1.5rem, 1rem + 2vw, 3rem);
+  }
+
+  .news-grid > .news-card:only-child h3 {
+    font-family: var(--font-serif);
+    font-size: var(--fs-xl);
+  }
+
+  .news-grid > .news-card:only-child p {
+    flex: 0 0 auto;
+    font-size: var(--fs-base);
+  }
+}
