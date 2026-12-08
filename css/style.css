@@ -1681,7 +1681,7 @@ a.social__link:hover {
 }
 
 .modal__media {
-  aspect-ratio: 16 / 8;
+  aspect-ratio: 16 / 10; /* rasmlar nisbati bilan bir xil — hech narsa qirqilmaydi */
   background: var(--navy-100);
 }
 
@@ -1900,4 +1900,8 @@ a.social__link:hover {
 
 .footer__contact a:hover {
   color: var(--gold-400);
+}
+
+.modal__actions {
+  margin-top: var(--space-5);
 }

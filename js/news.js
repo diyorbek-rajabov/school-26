@@ -70,6 +70,11 @@
       const paragraphs = (Array.isArray(item.body) ? item.body : [item.excerpt])
         .map((text) => `<p>${escapeHTML(text)}</p>`)
         .join('');
+      // Tashqi havola tugmasi — faqat xavfsiz https:// manzillar uchun
+      const linkUrl = typeof item.link?.url === 'string' && /^https:\/\//i.test(item.link.url) ? item.link.url : '';
+      const linkButton = linkUrl
+        ? `<p class="modal__actions"><a class="btn btn--gold" href="${escapeHTML(linkUrl)}" target="_blank" rel="noopener noreferrer">${escapeHTML(item.link.label || 'Batafsil')}${icon('external-link')}<span class="visually-hidden"> (yangi oynada)</span></a></p>`
+        : '';
 
       dialog.innerHTML = `
         <button type="button" class="modal__close" data-modal-close aria-label="Yopish">${icon('x')}</button>
@@ -84,6 +89,7 @@
             </div>
             <h2 id="news-modal-title">${escapeHTML(item.title)}</h2>
             ${paragraphs}
+            ${linkButton}
           </div>
         </div>`;
 

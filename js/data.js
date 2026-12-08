@@ -42,6 +42,23 @@
   /** Yangiliklar — NAMUNA kontent. Sana formati: YYYY-MM-DD. */
   const news = Object.freeze([
     {
+      id: 'canva-bepul-kurslar',
+      date: '2026-12-08',
+      category: 'E’lonlar',
+      image: 'canva-kurslari',
+      title: 'Canva’ning 300 dan ortiq kurslari aileaders.uz’da mutlaqo bepul',
+      excerpt:
+        'Grafik dizayn, taqdimot, infografika, video va SMM hamda sun’iy intellekt yordamida dizayn qilishni bepul o‘rganing.',
+      body: [
+        '“Besh million sun’iy intellekt yetakchilari” loyihasi doirasida aileaders.uz platformasida Canva’ning 300 dan ortiq dizayn kurslarini mutlaqo bepul o‘qish imkoniyati yaratildi.',
+        'Kurslarda grafik dizayn va kontent yaratishni dunyoning eng ommabop platformalaridan birida o‘rganish mumkin.',
+        'O‘rganish mumkin bo‘lgan yo‘nalishlar: grafik dizayn asoslari; taqdimot va infografika tayyorlash; ijtimoiy tarmoqlar uchun post va videolar yaratish; sun’iy intellekt vositalari yordamida dizayn qilish va boshqa ko‘plab qiziqarli kurslar.',
+        'O‘quvchilar, ota-onalar va ustozlarni ushbu imkoniyatdan foydalanishga taklif qilamiz!',
+      ],
+      // Ixtiyoriy: modal oynada tugma sifatida chiqadi (faqat https:// havolalar)
+      link: { url: 'https://aileaders.uz', label: 'aileaders.uz saytiga o‘tish' },
+    },
+    {
       id: 'yangi-oquv-yili',
       date: '2026-09-02',
       category: 'Tadbirlar',
