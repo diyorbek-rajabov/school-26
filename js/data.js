@@ -61,6 +61,34 @@
       // Ixtiyoriy: modal oynada tugma sifatida chiqadi (faqat https:// havolalar)
       link: { url: 'https://aileaders.uz', label: 'aileaders.uz saytiga o‘tish' },
     },
+    {
+      id: 'ota-onalar-yigilishi',
+      date: '2026-11-20',
+      category: 'E’lonlar',
+      image: 'assembly-hall',
+      title: 'Umummaktab ota-onalar yig‘ilishi haqida e’lon',
+      excerpt:
+        'Hurmatli ota-onalar! Birinchi chorak yakunlari va o‘quv jarayoni masalalari bo‘yicha umumiy yig‘ilishga taklif etamiz.',
+      body: [
+        'Yig‘ilishda birinchi chorak natijalari, davomat, o‘quvchilarning xavfsizligi va to‘garaklar faoliyati muhokama qilinadi.',
+        'Yig‘ilish sanasi, vaqti va joyi maktab ma’muriyati tomonidan alohida e’lon qilinadi.',
+        'Ushbu matn namuna sifatida berilgan — aniq sana va vaqtni kiriting.',
+      ],
+    },
+    {
+      id: 'kitobxonlik-haftaligi',
+      date: '2026-11-05',
+      category: 'Ma’naviyat',
+      image: 'library',
+      title: 'Maktab kutubxonasida kitobxonlik haftaligi',
+      excerpt:
+        'Kitobxonlik haftaligi doirasida adabiy kechalar, kitob taqdimotlari va “Eng faol kitobxon” tanlovi o‘tkazilmoqda.',
+      body: [
+        'Haftalik davomida o‘quvchilar sevimli asarlari haqida taqdimotlar tayyorlashdi, shoir va yozuvchilar ijodiga bag‘ishlangan adabiy kechalar o‘tkazildi.',
+        'Tanlov g‘oliblari haftalik yakunida taqdirlanadi.',
+        'Ushbu matn namuna sifatida berilgan — uni haqiqiy yangilik matni bilan almashtiring.',
+      ],
+    },
   ]);
 
   /**
