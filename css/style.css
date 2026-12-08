@@ -725,6 +725,7 @@ ol {
   position: relative;
   display: flex;
   align-items: center;
+  min-height: min(100vh, 920px);
   min-height: min(100svh, 920px);
   margin-top: calc(var(--header-h) * -1);
   padding-top: calc(var(--header-h) + var(--space-7));
@@ -1655,6 +1656,7 @@ a.social__link:hover {
 /* 9. MODAL OYNALAR ------------------------------------------------------ */
 .modal {
   width: min(820px, calc(100vw - 2rem));
+  max-height: calc(100vh - 2rem);
   max-height: calc(100dvh - 2rem);
   padding: 0;
   overflow: hidden;
@@ -1729,6 +1731,8 @@ a.social__link:hover {
 .lightbox {
   width: 100vw;
   max-width: 100vw;
+  height: 100vh;
+  max-height: 100vh;
   height: 100dvh;
   max-height: 100dvh;
   margin: 0;
@@ -1783,6 +1787,7 @@ a.social__link:hover {
   width: auto;
   max-width: 100%;
   /* yuqori panel (~72px) va sarlavha (~110px) uchun joy qoldiriladi */
+  max-height: calc(100vh - 190px);
   max-height: calc(100dvh - 190px);
   object-fit: contain;
   border-radius: var(--radius-sm);
