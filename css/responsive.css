@@ -20,6 +20,34 @@
   }
 }
 
+/* < 768px — telefon: hero rasmi kesilib, yaqinlashib ko'rinmasligi uchun
+   rasm tepada o'z nisbatida (16:10) ko'rsatiladi, matn esa uning ostida */
+@media (max-width: 767px) {
+  .hero {
+    --hero-img-h: 62.5vw;
+    align-items: flex-start;
+    min-height: 0;
+    padding-top: calc(var(--header-h) + var(--hero-img-h) - var(--space-4));
+  }
+
+  .hero__media,
+  .hero::before {
+    inset: var(--header-h) 0 auto 0;
+    height: var(--hero-img-h);
+  }
+
+  .hero__media img {
+    object-position: center top;
+    animation: none;
+  }
+
+  .hero::before {
+    background:
+      linear-gradient(0deg, var(--navy-950) 0%, rgba(6, 20, 40, 0) 38%),
+      linear-gradient(180deg, rgba(6, 20, 40, 0.35) 0%, rgba(6, 20, 40, 0) 22%);
+  }
+}
+
 /* < 600px — telefonlar: ixcham o'qituvchi kartalari va galereya yozuvlari */
 @media (max-width: 599px) {
   .teacher-grid {
