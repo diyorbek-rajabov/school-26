@@ -45,6 +45,25 @@
    */
   const news = Object.freeze([
     {
+      id: 'mening-maktabim-2026',
+      date: '2026-12-13',
+      category: 'E’lonlar',
+      image: 'mening-maktabim',
+      title: '“Mening maktabim” loyihasining navbatdagi bosqichi 16-dekabrda boshlanadi',
+      excerpt:
+        'O‘quvchilar tashabbusli budjeti: 5–11-sinf o‘quvchilari o‘z maktabi uchun g‘oyalarini taklif qilishi va ularga ovoz berishi mumkin.',
+      body: [
+        '2026–2027-o‘quv yili uchun o‘tkazilayotgan navbatdagi “Mening maktabim” loyihasiga shu yilning 16-dekabr kuni start beriladi.',
+        'Loyiha bosqichlari quyidagi muddatlarda o‘tkaziladi:',
+        '• 2026-yil 16–25-dekabr — o‘quvchilar tomonidan loyihalarni maxsus portalga kiritish;',
+        '• 2026-yil 26-dekabrdan 2027-yil 12-yanvargacha — vakolatli tashkilotlar tomonidan loyihalarni saralash;',
+        '• 2027-yil 13–22-yanvar — loyihalarga ovoz berish.',
+        'Loyihada umumiy o‘rta ta’lim tashkilotlarining 5-sinfdan 11-sinfgacha bo‘lgan o‘quvchilari ishtirok etadi. Har bir o‘quvchi o‘zi ta’lim olayotgan maktabga doir loyihalarni ilgari surishi hamda ushbu loyihalarga ovoz berishi mumkin.',
+        'G‘oyangizni taklif qiling, ovoz bering — maktabimizni birgalikda yanada qulay va zamonaviy qilamiz! Loyihaning keyingi jarayonlari haqida Ta’lim va ilm-fan vazirligining rasmiy kanallari orqali ma’lumot berib boriladi.',
+      ],
+      link: { url: 'https://openbudget.uz', label: 'openbudget.uz saytiga o‘tish' },
+    },
+    {
       id: 'canva-bepul-kurslar',
       date: '2026-12-08',
       category: 'E’lonlar',
