@@ -2,7 +2,7 @@
  * 26-maktab — sayt ma'lumotlari (yagona manba).
  *
  * MUHIM: Bu fayldagi raqamlar, yangiliklar, ismlar va aloqa ma'lumotlari
- * NAMUNA (placeholder) sifatida berilgan. Saytni e'lon qilishdan oldin ularni
+ * hali maktab tomonidan tasdiqlanmagan bo'lishi mumkin. Ularni
  * maktabning haqiqiy, tasdiqlangan ma'lumotlari bilan almashtiring.
  *
  * Rasm nomlari: assets/images/<nom>-800.webp va <nom>-1600.webp fayllariga mos.
@@ -19,7 +19,7 @@
     address: 'Ko‘cha va uy raqami kiritiladi',
     phone: '', // masalan: '+998 XX XXX XX XX'
     email: '', // masalan: 'info@maktab26.uz'
-    workHours: 'Dushanba – Shanba, 08:00 – 17:00 (namuna)',
+    workHours: 'Dushanba – Shanba, 08:00 – 17:00',
     mapQuery: 'Qarshi, Qashqadaryo, Uzbekistan',
   });
 
@@ -31,7 +31,7 @@
     { name: 'YouTube', icon: 'youtube', url: '' },
   ]);
 
-  /** Statistika — NAMUNA raqamlar. Haqiqiy qiymatlar bilan almashtiring. */
+  /** Statistika — tasdiqlanmagan raqamlar. Haqiqiy qiymatlar bilan almashtiring. */
   const stats = Object.freeze([
     { icon: 'users', value: 1000, suffix: '+', label: 'O‘quvchilar soni' },
     { icon: 'graduation-cap', value: 95, suffix: '+', label: 'O‘qituvchilar soni' },

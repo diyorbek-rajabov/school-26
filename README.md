@@ -31,10 +31,10 @@ assets/images/          WebP rasmlar (400 / 800 / 1600 px)
 assets/icons/           Favicon va sprite.svg (ma'lumot uchun nusxa)
 ```
 
-## ⚠️ Namuna (placeholder) ma'lumotlar — e'lon qilishdan oldin almashtiring
+## ⚠️ Maktab tasdiqlashi kerak bo'lgan ma'lumotlar
 
-Maktab haqidagi rasmiy ma'lumotlar mavjud bo'lmagani uchun quyidagilar **o'ylab topilmagan**,
-balki aniq "namuna / kiritiladi" deb belgilangan:
+Quyidagi ma'lumotlarni maktab bilan tekshiring va kerak bo'lsa haqiqiysiga almashtiring
+(kiritilmagan joylar saytda "kiritiladi" deb turadi):
 
 | Nima | Qayerda |
 |---|---|
@@ -47,7 +47,7 @@ balki aniq "namuna / kiritiladi" deb belgilangan:
 | Rahbariyat F.I.Sh., qabul jadvali | `pages/leadership.html` |
 | Maktab tarixi (yillar) | `pages/about.html` |
 | Qo‘ng‘iroqlar jadvali, to‘garaklar | `pages/students.html` |
-| Fotosuratlar | Unsplash’dan olingan namuna rasmlar — maktabning o‘z suratlari bilan almashtiring |
+| Fotosuratlar | Unsplash’dan olingan rasmlar bor — maktabning o‘z suratlari bilan almashtiring |
 
 Telefon/email kiritilsa, ular butun saytda avtomatik bosiladigan havolaga (`tel:` / `mailto:`) aylanadi.
 
