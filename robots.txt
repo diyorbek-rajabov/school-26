@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Sayt manzili (boshqa domenga ko'chirilsa, almashtiring):
-Sitemap: https://diyorbek-rajabov.github.io/school-26/sitemap.xml
+Sitemap: https://26-maktabim.uz/sitemap.xml
